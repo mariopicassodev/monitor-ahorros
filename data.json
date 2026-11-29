@@ -1,5 +1,5 @@
 {
-  "fecha_consulta": "2026-11-28 03:05",
+  "fecha_consulta": "2026-11-29 01:52",
   "errores": {},
   "dolares": {
     "oficial": 1625,
@@ -12,9 +12,9 @@
     "brecha_ccl_pct": 7.8
   },
   "riesgo_pais": {
-    "valor": 1067,
-    "fecha": "2026-11-26",
-    "variacion_30d": 314,
+    "valor": 960,
+    "fecha": "2026-11-27",
+    "variacion_30d": 197,
     "minimo_anio": 402,
     "maximo_anio": 1094
   },
@@ -28,8 +28,6 @@
     "depositos_usd_var_30d_pct": 2.34
   },
   "alertas": [
-    "Riesgo país en 1067 pb (umbral 1000)",
-    "Riesgo país subió 314 pb en 30 días",
     "CCL 5.4% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
   ],
   "proximas_fechas": [
@@ -37,28 +35,28 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 42
+      "dias": 41
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 124
+      "dias": 123
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 141
+      "dias": 140
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 162
+      "dias": 161
     }
   ],
-  "generado_utc": "2026-11-28 03:05 UTC",
+  "generado_utc": "2026-11-29 01:52 UTC",
   "umbrales": {
     "riesgo_pais": 1000,
     "riesgo_pais_suba_30d": 200,
@@ -72,73 +70,73 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 42
+      "dias": 41
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 124
+      "dias": 123
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 141
+      "dias": 140
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 162
+      "dias": 161
     },
     {
       "fecha": "2027-06-13",
       "aprox": false,
       "evento": "Elecciones generales en Santa Fe",
-      "dias": 197
+      "dias": 196
     },
     {
       "fecha": "2027-07-09",
       "aprox": false,
       "evento": "Pago a bonistas - el más grande del año",
-      "dias": 223
+      "dias": 222
     },
     {
       "fecha": "2027-08-15",
       "aprox": true,
       "evento": "PASO nacionales (si no se suspenden) - agosto",
-      "dias": 260
+      "dias": 259
     },
     {
       "fecha": "2027-10-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL - octubre",
-      "dias": 307
+      "dias": 306
     },
     {
       "fecha": "2027-10-24",
       "aprox": false,
       "evento": "Elecciones generales (presidente)",
-      "dias": 330
+      "dias": 329
     },
     {
       "fecha": "2027-10-29",
       "aprox": false,
       "evento": "Vence el Bonar AO27",
-      "dias": 335
+      "dias": 334
     },
     {
       "fecha": "2027-11-21",
       "aprox": false,
       "evento": "Posible balotaje",
-      "dias": 358
+      "dias": 357
     },
     {
       "fecha": "2027-12-10",
       "aprox": false,
       "evento": "Cambio o continuidad de gobierno",
-      "dias": 377
+      "dias": 376
     }
   ]
 }
