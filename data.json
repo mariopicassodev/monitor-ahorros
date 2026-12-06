@@ -1,5 +1,5 @@
 {
-  "fecha_consulta": "2026-12-05 02:46",
+  "fecha_consulta": "2026-12-06 02:04",
   "errores": {},
   "dolares": {
     "oficial": 1645,
@@ -12,9 +12,9 @@
     "brecha_ccl_pct": 6.3
   },
   "riesgo_pais": {
-    "valor": 984,
-    "fecha": "2026-12-03",
-    "variacion_30d": 153,
+    "valor": 923,
+    "fecha": "2026-12-04",
+    "variacion_30d": 71,
     "minimo_anio": 402,
     "maximo_anio": 1094
   },
@@ -35,28 +35,28 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 35
+      "dias": 34
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 117
+      "dias": 116
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 134
+      "dias": 133
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 155
+      "dias": 154
     }
   ],
-  "generado_utc": "2026-12-05 02:46 UTC",
+  "generado_utc": "2026-12-06 02:04 UTC",
   "umbrales": {
     "riesgo_pais": 1000,
     "riesgo_pais_suba_30d": 200,
@@ -70,73 +70,73 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 35
+      "dias": 34
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 117
+      "dias": 116
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 134
+      "dias": 133
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 155
+      "dias": 154
     },
     {
       "fecha": "2027-06-13",
       "aprox": false,
       "evento": "Elecciones generales en Santa Fe",
-      "dias": 190
+      "dias": 189
     },
     {
       "fecha": "2027-07-09",
       "aprox": false,
       "evento": "Pago a bonistas - el más grande del año",
-      "dias": 216
+      "dias": 215
     },
     {
       "fecha": "2027-08-15",
       "aprox": true,
       "evento": "PASO nacionales (si no se suspenden) - agosto",
-      "dias": 253
+      "dias": 252
     },
     {
       "fecha": "2027-10-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL - octubre",
-      "dias": 300
+      "dias": 299
     },
     {
       "fecha": "2027-10-24",
       "aprox": false,
       "evento": "Elecciones generales (presidente)",
-      "dias": 323
+      "dias": 322
     },
     {
       "fecha": "2027-10-29",
       "aprox": false,
       "evento": "Vence el Bonar AO27",
-      "dias": 328
+      "dias": 327
     },
     {
       "fecha": "2027-11-21",
       "aprox": false,
       "evento": "Posible balotaje",
-      "dias": 351
+      "dias": 350
     },
     {
       "fecha": "2027-12-10",
       "aprox": false,
       "evento": "Cambio o continuidad de gobierno",
-      "dias": 370
+      "dias": 369
     }
   ]
 }
