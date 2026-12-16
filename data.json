@@ -1,62 +1,62 @@
 {
-  "fecha_consulta": "2026-12-15 15:16",
+  "fecha_consulta": "2026-12-16 09:26",
   "errores": {},
   "dolares": {
-    "oficial": 1655,
-    "mep": 1665.1,
+    "oficial": 1650,
+    "mep": 1672.6,
     "blue": 1705,
-    "ccl": 1761.8,
-    "ccl_vs_mep_pct": 5.8,
-    "brecha_mep_pct": 0.6,
-    "brecha_blue_pct": 3.0,
-    "brecha_ccl_pct": 6.5
+    "ccl": 1759.9,
+    "ccl_vs_mep_pct": 5.2,
+    "brecha_mep_pct": 1.4,
+    "brecha_blue_pct": 3.3,
+    "brecha_ccl_pct": 6.7
   },
   "riesgo_pais": {
-    "valor": 940,
-    "fecha": "2026-12-11",
-    "variacion_30d": 88,
+    "valor": 971,
+    "fecha": "2026-12-14",
+    "variacion_30d": 141,
     "minimo_anio": 402,
     "maximo_anio": 1094
   },
   "bcra": {
-    "reservas_musd": 49601.0,
-    "reservas_fecha": "2026-12-10",
+    "reservas_musd": 49688.0,
+    "reservas_fecha": "2026-12-11",
     "reservas_semanas_cayendo": 0,
-    "reservas_var_7d_musd": 434,
-    "depositos_usd_valor": 44326.0,
+    "reservas_var_7d_musd": 429,
+    "depositos_usd_valor": 44426.0,
     "depositos_usd_desc": "Depósitos del sector privado no financiero",
-    "depositos_usd_var_30d_pct": 3.42
+    "depositos_usd_var_30d_pct": 3.66
   },
   "alertas": [
-    "CCL 5.8% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
+    "CCL 5.2% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
   ],
   "proximas_fechas": [
     {
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 25
+      "dias": 24
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 107
+      "dias": 106
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 124
+      "dias": 123
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 145
+      "dias": 144
     }
   ],
-  "generado_utc": "2026-12-15 15:16 UTC",
+  "generado_utc": "2026-12-16 09:26 UTC",
   "umbrales": {
     "riesgo_pais": 1000,
     "riesgo_pais_suba_30d": 200,
@@ -70,73 +70,73 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 25
+      "dias": 24
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 107
+      "dias": 106
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 124
+      "dias": 123
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 145
+      "dias": 144
     },
     {
       "fecha": "2027-06-13",
       "aprox": false,
       "evento": "Elecciones generales en Santa Fe",
-      "dias": 180
+      "dias": 179
     },
     {
       "fecha": "2027-07-09",
       "aprox": false,
       "evento": "Pago a bonistas - el más grande del año",
-      "dias": 206
+      "dias": 205
     },
     {
       "fecha": "2027-08-15",
       "aprox": true,
       "evento": "PASO nacionales (si no se suspenden) - agosto",
-      "dias": 243
+      "dias": 242
     },
     {
       "fecha": "2027-10-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL - octubre",
-      "dias": 290
+      "dias": 289
     },
     {
       "fecha": "2027-10-24",
       "aprox": false,
       "evento": "Elecciones generales (presidente)",
-      "dias": 313
+      "dias": 312
     },
     {
       "fecha": "2027-10-29",
       "aprox": false,
       "evento": "Vence el Bonar AO27",
-      "dias": 318
+      "dias": 317
     },
     {
       "fecha": "2027-11-21",
       "aprox": false,
       "evento": "Posible balotaje",
-      "dias": 341
+      "dias": 340
     },
     {
       "fecha": "2027-12-10",
       "aprox": false,
       "evento": "Cambio o continuidad de gobierno",
-      "dias": 360
+      "dias": 359
     }
   ]
 }
