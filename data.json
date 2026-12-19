@@ -1,5 +1,5 @@
 {
-  "fecha_consulta": "2026-12-19 00:06",
+  "fecha_consulta": "2026-12-19 23:43",
   "errores": {},
   "dolares": {
     "oficial": 1650,
@@ -12,9 +12,9 @@
     "brecha_ccl_pct": 6.0
   },
   "riesgo_pais": {
-    "valor": 816,
-    "fecha": "2026-12-17",
-    "variacion_30d": -38,
+    "valor": 805,
+    "fecha": "2026-12-18",
+    "variacion_30d": -43,
     "minimo_anio": 402,
     "maximo_anio": 1094
   },
@@ -56,7 +56,7 @@
       "dias": 141
     }
   ],
-  "generado_utc": "2026-12-19 00:06 UTC",
+  "generado_utc": "2026-12-19 23:43 UTC",
   "umbrales": {
     "riesgo_pais": 1000,
     "riesgo_pais_suba_30d": 200,
