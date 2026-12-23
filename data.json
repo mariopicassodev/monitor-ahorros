@@ -1,62 +1,62 @@
 {
-  "fecha_consulta": "2026-12-22 02:33",
+  "fecha_consulta": "2026-12-23 01:03",
   "errores": {},
   "dolares": {
     "oficial": 1655,
-    "mep": 1672.6,
+    "mep": 1673.7,
     "blue": 1705,
-    "ccl": 1762.4,
-    "ccl_vs_mep_pct": 5.4,
+    "ccl": 1757.6,
+    "ccl_vs_mep_pct": 5.0,
     "brecha_mep_pct": 1.1,
     "brecha_blue_pct": 3.0,
-    "brecha_ccl_pct": 6.5
+    "brecha_ccl_pct": 6.2
   },
   "riesgo_pais": {
-    "valor": 805,
-    "fecha": "2026-12-18",
-    "variacion_30d": -43,
+    "valor": 785,
+    "fecha": "2026-12-21",
+    "variacion_30d": -285,
     "minimo_anio": 402,
     "maximo_anio": 1094
   },
   "bcra": {
-    "reservas_musd": 51577.0,
-    "reservas_fecha": "2026-12-17",
+    "reservas_musd": 51833.0,
+    "reservas_fecha": "2026-12-18",
     "reservas_semanas_cayendo": 0,
-    "reservas_var_7d_musd": 1976,
-    "depositos_usd_valor": 44782.0,
+    "reservas_var_7d_musd": 2145,
+    "depositos_usd_valor": 44889.0,
     "depositos_usd_desc": "Depósitos del sector privado no financiero",
-    "depositos_usd_var_30d_pct": 4.29
+    "depositos_usd_var_30d_pct": 4.21
   },
   "alertas": [
-    "CCL 5.4% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
+    "CCL 5.0% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
   ],
   "proximas_fechas": [
     {
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 18
+      "dias": 17
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 100
+      "dias": 99
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 117
+      "dias": 116
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 138
+      "dias": 137
     }
   ],
-  "generado_utc": "2026-12-22 02:33 UTC",
+  "generado_utc": "2026-12-23 01:03 UTC",
   "umbrales": {
     "riesgo_pais": 1000,
     "riesgo_pais_suba_30d": 200,
@@ -70,73 +70,73 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 18
+      "dias": 17
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 100
+      "dias": 99
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 117
+      "dias": 116
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 138
+      "dias": 137
     },
     {
       "fecha": "2027-06-13",
       "aprox": false,
       "evento": "Elecciones generales en Santa Fe",
-      "dias": 173
+      "dias": 172
     },
     {
       "fecha": "2027-07-09",
       "aprox": false,
       "evento": "Pago a bonistas - el más grande del año",
-      "dias": 199
+      "dias": 198
     },
     {
       "fecha": "2027-08-15",
       "aprox": true,
       "evento": "PASO nacionales (si no se suspenden) - agosto",
-      "dias": 236
+      "dias": 235
     },
     {
       "fecha": "2027-10-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL - octubre",
-      "dias": 283
+      "dias": 282
     },
     {
       "fecha": "2027-10-24",
       "aprox": false,
       "evento": "Elecciones generales (presidente)",
-      "dias": 306
+      "dias": 305
     },
     {
       "fecha": "2027-10-29",
       "aprox": false,
       "evento": "Vence el Bonar AO27",
-      "dias": 311
+      "dias": 310
     },
     {
       "fecha": "2027-11-21",
       "aprox": false,
       "evento": "Posible balotaje",
-      "dias": 334
+      "dias": 333
     },
     {
       "fecha": "2027-12-10",
       "aprox": false,
       "evento": "Cambio o continuidad de gobierno",
-      "dias": 353
+      "dias": 352
     }
   ]
 }
