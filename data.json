@@ -1,62 +1,62 @@
 {
-  "fecha_consulta": "2026-12-23 01:03",
+  "fecha_consulta": "2026-12-24 01:10",
   "errores": {},
   "dolares": {
     "oficial": 1655,
-    "mep": 1673.7,
+    "mep": 1663.1,
     "blue": 1705,
-    "ccl": 1757.6,
-    "ccl_vs_mep_pct": 5.0,
-    "brecha_mep_pct": 1.1,
+    "ccl": 1751.3,
+    "ccl_vs_mep_pct": 5.3,
+    "brecha_mep_pct": 0.5,
     "brecha_blue_pct": 3.0,
-    "brecha_ccl_pct": 6.2
+    "brecha_ccl_pct": 5.8
   },
   "riesgo_pais": {
-    "valor": 785,
-    "fecha": "2026-12-21",
-    "variacion_30d": -285,
+    "valor": 793,
+    "fecha": "2026-12-22",
+    "variacion_30d": -277,
     "minimo_anio": 402,
     "maximo_anio": 1094
   },
   "bcra": {
-    "reservas_musd": 51833.0,
-    "reservas_fecha": "2026-12-18",
+    "reservas_musd": 52131.0,
+    "reservas_fecha": "2026-12-21",
     "reservas_semanas_cayendo": 0,
-    "reservas_var_7d_musd": 2145,
-    "depositos_usd_valor": 44889.0,
+    "reservas_var_7d_musd": 2397,
+    "depositos_usd_valor": 45175.0,
     "depositos_usd_desc": "Depósitos del sector privado no financiero",
-    "depositos_usd_var_30d_pct": 4.21
+    "depositos_usd_var_30d_pct": 4.64
   },
   "alertas": [
-    "CCL 5.0% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
+    "CCL 5.3% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
   ],
   "proximas_fechas": [
     {
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 17
+      "dias": 16
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 99
+      "dias": 98
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 116
+      "dias": 115
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 137
+      "dias": 136
     }
   ],
-  "generado_utc": "2026-12-23 01:03 UTC",
+  "generado_utc": "2026-12-24 01:10 UTC",
   "umbrales": {
     "riesgo_pais": 1000,
     "riesgo_pais_suba_30d": 200,
@@ -70,73 +70,73 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 17
+      "dias": 16
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 99
+      "dias": 98
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 116
+      "dias": 115
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 137
+      "dias": 136
     },
     {
       "fecha": "2027-06-13",
       "aprox": false,
       "evento": "Elecciones generales en Santa Fe",
-      "dias": 172
+      "dias": 171
     },
     {
       "fecha": "2027-07-09",
       "aprox": false,
       "evento": "Pago a bonistas - el más grande del año",
-      "dias": 198
+      "dias": 197
     },
     {
       "fecha": "2027-08-15",
       "aprox": true,
       "evento": "PASO nacionales (si no se suspenden) - agosto",
-      "dias": 235
+      "dias": 234
     },
     {
       "fecha": "2027-10-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL - octubre",
-      "dias": 282
+      "dias": 281
     },
     {
       "fecha": "2027-10-24",
       "aprox": false,
       "evento": "Elecciones generales (presidente)",
-      "dias": 305
+      "dias": 304
     },
     {
       "fecha": "2027-10-29",
       "aprox": false,
       "evento": "Vence el Bonar AO27",
-      "dias": 310
+      "dias": 309
     },
     {
       "fecha": "2027-11-21",
       "aprox": false,
       "evento": "Posible balotaje",
-      "dias": 333
+      "dias": 332
     },
     {
       "fecha": "2027-12-10",
       "aprox": false,
       "evento": "Cambio o continuidad de gobierno",
-      "dias": 352
+      "dias": 351
     }
   ]
 }
