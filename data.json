@@ -1,62 +1,62 @@
 {
-  "fecha_consulta": "2026-12-24 01:10",
+  "fecha_consulta": "2026-12-25 01:05",
   "errores": {},
   "dolares": {
     "oficial": 1655,
-    "mep": 1663.1,
+    "mep": 1928.8,
     "blue": 1705,
     "ccl": 1751.3,
-    "ccl_vs_mep_pct": 5.3,
-    "brecha_mep_pct": 0.5,
+    "ccl_vs_mep_pct": -9.2,
+    "brecha_mep_pct": 16.5,
     "brecha_blue_pct": 3.0,
     "brecha_ccl_pct": 5.8
   },
   "riesgo_pais": {
-    "valor": 793,
-    "fecha": "2026-12-22",
-    "variacion_30d": -277,
+    "valor": 792,
+    "fecha": "2026-12-23",
+    "variacion_30d": -243,
     "minimo_anio": 402,
     "maximo_anio": 1094
   },
   "bcra": {
-    "reservas_musd": 52131.0,
-    "reservas_fecha": "2026-12-21",
+    "reservas_musd": 52115.0,
+    "reservas_fecha": "2026-12-22",
     "reservas_semanas_cayendo": 0,
-    "reservas_var_7d_musd": 2397,
-    "depositos_usd_valor": 45175.0,
+    "reservas_var_7d_musd": 1988,
+    "depositos_usd_valor": 45286.0,
     "depositos_usd_desc": "Depósitos del sector privado no financiero",
-    "depositos_usd_var_30d_pct": 4.64
+    "depositos_usd_var_30d_pct": 4.24
   },
   "alertas": [
-    "CCL 5.3% por encima del MEP (umbral 5.0%): sacar dólares al exterior está costando más"
+    "Brecha MEP vs oficial: 16.5% (umbral 15.0%)"
   ],
   "proximas_fechas": [
     {
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 16
+      "dias": 15
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 98
+      "dias": 97
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 115
+      "dias": 114
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 136
+      "dias": 135
     }
   ],
-  "generado_utc": "2026-12-24 01:10 UTC",
+  "generado_utc": "2026-12-25 01:05 UTC",
   "umbrales": {
     "riesgo_pais": 1000,
     "riesgo_pais_suba_30d": 200,
@@ -70,73 +70,73 @@
       "fecha": "2027-01-09",
       "aprox": false,
       "evento": "Pago a bonistas (Bonares y Globales)",
-      "dias": 16
+      "dias": 15
     },
     {
       "fecha": "2027-04-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL (deuda del BCRA) - abril",
-      "dias": 98
+      "dias": 97
     },
     {
       "fecha": "2027-04-18",
       "aprox": false,
       "evento": "PASO provinciales en Santa Fe",
-      "dias": 115
+      "dias": 114
     },
     {
       "fecha": "2027-05-09",
       "aprox": false,
       "evento": "Elecciones provinciales en Tucumán",
-      "dias": 136
+      "dias": 135
     },
     {
       "fecha": "2027-06-13",
       "aprox": false,
       "evento": "Elecciones generales en Santa Fe",
-      "dias": 171
+      "dias": 170
     },
     {
       "fecha": "2027-07-09",
       "aprox": false,
       "evento": "Pago a bonistas - el más grande del año",
-      "dias": 197
+      "dias": 196
     },
     {
       "fecha": "2027-08-15",
       "aprox": true,
       "evento": "PASO nacionales (si no se suspenden) - agosto",
-      "dias": 234
+      "dias": 233
     },
     {
       "fecha": "2027-10-01",
       "aprox": true,
       "evento": "Vencimiento BOPREAL - octubre",
-      "dias": 281
+      "dias": 280
     },
     {
       "fecha": "2027-10-24",
       "aprox": false,
       "evento": "Elecciones generales (presidente)",
-      "dias": 304
+      "dias": 303
     },
     {
       "fecha": "2027-10-29",
       "aprox": false,
       "evento": "Vence el Bonar AO27",
-      "dias": 309
+      "dias": 308
     },
     {
       "fecha": "2027-11-21",
       "aprox": false,
       "evento": "Posible balotaje",
-      "dias": 332
+      "dias": 331
     },
     {
       "fecha": "2027-12-10",
       "aprox": false,
       "evento": "Cambio o continuidad de gobierno",
-      "dias": 351
+      "dias": 350
     }
   ]
 }
